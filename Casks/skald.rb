@@ -2,8 +2,8 @@
 # packaging/macos/cask.sh writes a release's version, its zip's SHA-256 and the oldest macOS the bundle runs on in
 # place of the placeholders; the release workflow commits the result to the tap (packaging/RELEASING.md).
 cask "skald" do
-  version "0.1.0"
-  sha256 "b903fee6bfcfd1537d03c8752dcc6cdde3974efe384c430cc8a9789ad9f0ec73"
+  version "0.1.1"
+  sha256 "cce0c20621175cd0d4aac913348d7e1a36e6fa3007691718a35742155d0e01bf"
 
   url "https://github.com/icebit-no/skald/releases/download/v#{version}/Skald-#{version}.zip"
   name "Skald"
