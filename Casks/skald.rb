@@ -2,8 +2,8 @@
 # packaging/macos/cask.sh writes a release's version, its zip's SHA-256 and the oldest macOS the bundle runs on in
 # place of the placeholders; the release workflow commits the result to the tap (packaging/RELEASING.md).
 cask "skald" do
-  version "0.1.7"
-  sha256 "eff95e3850e4057697800d503974cbf0ee1eca1f034cb0a7ca0561caebd3c0e3"
+  version "0.1.8"
+  sha256 "b78de4818d41e65fe523183e79b732a35408582d94969510ceab6371d0d73cdf"
 
   url "https://github.com/icebit-no/skald/releases/download/v#{version}/Skald-#{version}.zip"
   name "Skald"
@@ -12,7 +12,7 @@ cask "skald" do
 
   # Skald ships for Apple Silicon only (D-34).
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :sonoma
 
   app "Skald.app"
   # The command line is the app's own executable (D-25), linked so it stays the same build after every upgrade.
